@@ -4,3 +4,5 @@
 *.tfvars
 *.csv
 __pycache__/
+*.csv
+__pycache__/
